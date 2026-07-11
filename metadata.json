@@ -1,0 +1,6 @@
+{
+  "name": "VibeShort",
+  "description": "VibeShort is a modern TikTok-like short video sharing application with smooth navigation, social features, chat, and native polish.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
